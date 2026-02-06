@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Participation 5: JS Functions</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/Q3/DRILL1/styles.css">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Sum of Two Variables</h1>
+
+        <form>
+            <label>First Number:</label><br>
+            <input type="number" id="no1" class="form-control"><br>
+
+            <label>Second Number:</label><br>
+            <input type="number" id="no2" class="form-control"><br>
+
+            <p id="quote">The sum of two variables is</p>
+
+            <button type="button" class="btn btn-warning" onclick="getSum()">Calc.</button>
+            <button type="button" class="btn btn-success" onclick="window.location.reload()">Refresh</button>
+
+        </form>
+
+    </div>
+
+    <script>
+        function getSum(){
+            let num1 = Number(document.getElementById("no1").value);
+            let num2 = Number(document.getElementById("no2").value);
+            let sagot = num1 + num2;
+
+            document.getElementById("quote").innerHTML=
+                "The sum of two variables is " + sagot;
+
+        }
+    </script>
+
+</body>
+</html>
